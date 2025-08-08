@@ -1,0 +1,53 @@
+
+
+---
+
+## 💡 How to Run
+
+1. Clone or download the repository
+2. Open the project in VS Code or any code editor
+3. Open `index.html` in your browser
+4. Use Chrome DevTools (F12 → Toggle Device Toolbar) to test responsiveness
+
+---
+
+## 🛠️ Tools Used
+
+- HTML5
+- CSS3
+- Media Queries
+- Chrome DevTools (for mobile simulation)
+- VS Code
+
+---
+
+## 🎯 Learning Objectives
+
+- Understand how to apply `@media` queries for responsiveness
+- Learn to convert a fixed desktop layout into a fluid mobile experience
+- Practice writing clean, adaptable CSS code
+
+---
+
+## 📸 Screenshots
+
+### 💻 Desktop View
+
+![Desktop View](https://via.placeholder.com/600x300?text=Desktop+Screenshot)
+
+### 📱 Mobile View
+
+![Mobile View](https://via.placeholder.com/300x600?text=Mobile+Screenshot)
+
+---
+
+## ✍️ Author
+
+**Your Name Here**  
+[Your GitHub Profile](https://github.com/yourusername)
+
+---
+
+## 📄 License
+
+This project is open-source and free to use for educational or personal purposes.
